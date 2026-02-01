@@ -10,7 +10,6 @@ import dev.luisf.shopcartservice.exceptions.BusinessException;
 import dev.luisf.shopcartservice.exceptions.DataNotFoundException;
 import dev.luisf.shopcartservice.repository.ShopCartRepository;
 import lombok.RequiredArgsConstructor;
-import org.jspecify.annotations.Nullable;
 import org.springframework.stereotype.Service;
 
 import java.util.ArrayList;
